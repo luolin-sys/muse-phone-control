@@ -1,4 +1,4 @@
-# Muse 备用机远程控制（Muse Phone Control）
+# Muse 安卓手机远程控制（Muse Phone Control）
 
 把一台闲置安卓备用机变成可远程控制的设备，供 AI 助手（如 Muse）通过局域网 / Tailscale 操作。下载仓库里的 `muse-phone-control-v6.apk` 装上就能用，也可以看源码自己编译。
 
