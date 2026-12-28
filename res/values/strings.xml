@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Muse备用机控制</string>
+    <string name="accessibility_desc">让 Muse 通过 Tailscale 私人网络远程操作这台备用机：读屏、截图、点击、滑动、输入文字。银行支付购物类应用会被屏蔽。</string>
+</resources>
